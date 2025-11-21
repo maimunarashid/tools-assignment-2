@@ -1,0 +1,189 @@
+[
+  {
+    "id": "SK001",
+    "name": "Freyia's Milk Facewash 100ml",
+    "brand": "Freyia",
+    "price": 1300,
+    "discounted_price": 560,
+    "label": "COMBO OFFER",
+    "description": "Gentle cleansing milk facewash suitable for all skin types.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["facewash", "combo", "gentle", "hydrating"]
+  },
+  {
+    "id": "SK002",
+    "name": "Zayn & Myza Vitamin C Serum + 3x Vitamin E",
+    "brand": "Zayn & Myza",
+    "price": 899,
+    "discounted_price": 649,
+    "label": "COMBO OFFER",
+    "description": "Brightening serum combo with antioxidant-rich formula.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["serum", "vitamin C", "combo", "brightening"]
+  },
+  {
+    "id": "SK003",
+    "name": "Zayn & Myza Vitamin C Face Serum (Pack of 2)",
+    "brand": "Zayn & Myza",
+    "price": 1398,
+    "discounted_price": 1099,
+    "label": "PACK OF 02",
+    "description": "Twin pack of vitamin C serum for radiant skin.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["serum", "vitamin C", "pack", "radiance"]
+  },
+  {
+    "id": "SK004",
+    "name": "Freyia's Sunscreen SPF 50++ For Oily Skin",
+    "brand": "Freyia",
+    "price": 950,
+    "discounted_price": 750,
+    "label": "-21%",
+    "description": "Oil-free sunscreen with high SPF protection.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["sunscreen", "SPF 50", "oily skin", "UV protection"]
+  },
+  {
+    "id": "SK005",
+    "name": "Simple Hydrating Light Moisturizer 125ml",
+    "brand": "Simple",
+    "price": 850,
+    "discounted_price": 720,
+    "label": "-15%",
+    "description": "Lightweight moisturizer for daily hydration.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["moisturizer", "hydrating", "lightweight", "daily use"]
+  },
+  {
+    "id": "SK006",
+    "name": "Cetaphil Gentle Skin Cleanser 250ml",
+    "brand": "Cetaphil",
+    "price": 1100,
+    "discounted_price": 950,
+    "label": "-14%",
+    "description": "Dermatologist-recommended cleanser for sensitive skin.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["cleanser", "gentle", "sensitive skin", "dermatologist"]
+  },
+  {
+    "id": "SK007",
+    "name": "Neutrogena Hydro Boost Water Gel 50ml",
+    "brand": "Neutrogena",
+    "price": 1450,
+    "discounted_price": 1250,
+    "label": "-14%",
+    "description": "Water gel moisturizer with hyaluronic acid.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["moisturizer", "hyaluronic acid", "hydration", "gel"]
+  },
+  {
+    "id": "SK008",
+    "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "brand": "The Ordinary",
+    "price": 1200,
+    "discounted_price": 990,
+    "label": "-17%",
+    "description": "Serum for blemish control and oil regulation.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["serum", "niacinamide", "zinc", "blemish control"]
+  },
+  {
+    "id": "SK009",
+    "name": "COSRX Advanced Snail 96 Mucin Power Essence",
+    "brand": "COSRX",
+    "price": 1600,
+    "discounted_price": 1350,
+    "label": "-16%",
+    "description": "Snail mucin essence for skin repair and hydration.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["essence", "snail mucin", "repair", "hydration"]
+  },
+  {
+    "id": "SK010",
+    "name": "La Roche-Posay Anthelios Invisible Fluid SPF50+",
+    "brand": "La Roche-Posay",
+    "price": 1800,
+    "discounted_price": 1550,
+    "label": "-14%",
+    "description": "Lightweight sunscreen for sensitive skin.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["sunscreen", "SPF 50", "sensitive skin", "fluid"]
+  },
+  {
+    "id": "SK011",
+    "name": "Garnier Micellar Cleansing Water 400ml",
+    "brand": "Garnier",
+    "price": 650,
+    "discounted_price": 550,
+    "label": "-15%",
+    "description": "Micellar water for makeup removal and cleansing.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["micellar", "makeup remover", "cleansing", "gentle"]
+  },
+  {
+    "id": "SK012",
+    "name": "L'Oreal Revitalift Hyaluronic Acid Serum",
+    "brand": "L'Oreal",
+    "price": 1400,
+    "discounted_price": 1190,
+    "label": "-15%",
+    "description": "Anti-aging serum with hyaluronic acid.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["serum", "anti-aging", "hyaluronic acid", "firming"]
+  },
+  {
+    "id": "SK013",
+    "name": "Aveeno Daily Moisturizing Lotion 354ml",
+    "brand": "Aveeno",
+    "price": 950,
+    "discounted_price": 820,
+    "label": "-14%",
+    "description": "Oat-based lotion for dry skin relief.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["lotion", "moisturizing", "oat", "dry skin"]
+  },
+  {
+    "id": "SK014",
+    "name": "Bio-Oil Skincare Oil 125ml",
+    "brand": "Bio-Oil",
+    "price": 1150,
+    "discounted_price": 980,
+    "label": "-15%",
+    "description": "Multi-use oil for scars and uneven skin tone.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["oil", "scars", "skin tone", "hydration"]
+  },
+  {
+    "id": "SK015",
+    "name": "Nivea Soft Moisturizing Cream 200ml",
+    "brand": "Nivea",
+    "price": 500,
+    "discounted_price": 430,
+    "label": "-14%",
+    "description": "Soft cream for face, body, and hands.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["cream", "moisturizing", "multi-use", "soft"]
+  },
+  {
+    "id": "SK016",
+    "name": "Himalaya Purifying Neem Face Wash 150ml",
+    "brand": "Himalaya",
+    "price": 350,
+    "discounted_price": 299,
+    "label": "-15%",
+    "description": "Neem-based facewash for acne-prone skin.",
+    "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+    "tags": ["facewash", "neem", "acne", "purifying"]
+  },
+    {
+        "id": "SK017",
+        "name": "Olay Regenerist Micro-Sculpting Cream 50g",
+        "brand": "Olay",
+        "price": 2000,
+        "discounted_price": 1699,
+        "label": "-15%",
+        "description": "Anti-aging cream with hyaluronic acid and peptides.",
+        "image_url": "https://i.ibb.co.com/DHWx3VSV/Freyia-s-Milk-Facewash-100ml.jpg",
+        "tags": ["cream", "anti-aging", "hyaluronic acid", "peptides"]
+    } 
+]  
